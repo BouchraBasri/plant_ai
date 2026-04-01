@@ -1,0 +1,4 @@
+venv
+trained_model.keras
+__pycache__
+.ipynb_checkpoints
